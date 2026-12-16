@@ -1,7 +1,7 @@
 # MATLAB-FWHM-Analysis
 
 MATLAB-based batch calculation of full width at half maximum (FWHM) from histogram data.
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291622.svg)](https://doi.org/10.5281/zenodo.25291622)
 ## Features
 
 - Batch processing of TXT files contained in a ZIP archive.
