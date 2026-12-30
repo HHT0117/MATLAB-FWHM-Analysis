@@ -4,7 +4,7 @@ MATLAB-based batch calculation of full width at half maximum (FWHM) from histogr
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291622.svg)](https://doi.org/10.5281/zenodo.25291622)
 
-The DOI links to the existing archived record, which may differ from the current code on the main branch.
+The DOI links to the archival record for this software. The code initially uploaded was incorrect; the current script is the intended FWHM analysis script.
 
 ## Features
 
@@ -32,7 +32,7 @@ Each `.dat` file should contain numeric data with at least two columns, with no 
 
 The X values should be distinct and ordered, and sufficient data must fall within the selected X-axis range.
 
-The existing `example_data.zip` contains the earlier input format; extract and convert its files to numeric DAT files before using them with the current script.
+The example dataset in `example_data.zip` uses an earlier input format; extract and convert its files to numeric DAT files before using them with the current script.
 
 ## Usage
 
